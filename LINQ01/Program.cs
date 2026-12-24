@@ -97,6 +97,18 @@ namespace LINQ01
             //}
             #endregion
 
+            #region Question 9
+            //9. Get all products from the "Beverages" category, sorted by UnitsInStock descending. Print name and stock.
+
+            //var result = Source.ProductList.Where(p => p.Category == "Beverages").OrderByDescending(p => p.UnitsInStock).Select(p => new { p.ProductName, p.UnitsInStock });
+            //foreach (var item in result)
+            //{
+            //    Console.WriteLine(item);
+            //}
+            #endregion
+
+
+
         }
     }
 }
