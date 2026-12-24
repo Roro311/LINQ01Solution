@@ -22,7 +22,14 @@
             //}
             #endregion
 
-
+            #region Question 3
+            //3. Sort all products by UnitPrice (ascending). Print each product's name and price.
+            //var result = Source.ProductList.OrderBy(p => p.UnitPrice);
+            //foreach (var item in result)
+            //{
+            //    Console.WriteLine(item);
+            //}
+            #endregion
 
         }
     }
