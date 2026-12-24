@@ -107,7 +107,14 @@ namespace LINQ01
             //}
             #endregion
 
+            #region Question 10
+            //10. Using QUERY SYNTAX with a compound from clause, list all orders placed in 1997 or later showing CustomerID and OrderDate.
+            //var result = from c in Source.CustomerList
+            //             from o in c.Orders
+            //             where o.OrderDate.Year >= 1997
+            //             select new { c.CustomerID, o.OrderDate };
 
+            #endregion
 
         }
     }
