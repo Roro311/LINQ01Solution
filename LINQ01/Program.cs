@@ -1,4 +1,7 @@
-﻿namespace LINQ01
+﻿using System.Drawing;
+using System.Xml.Linq;
+
+namespace LINQ01
 {
     internal class Program
     {
@@ -53,6 +56,23 @@
             #region Question five
             //5. Get all products that are in stock (UnitsInStock > 0) and belong to the "Condiments" category.
             //var result = Source.ProductList.Where(p => p.UnitsInStock > 0 && p.Category == "Condiments");
+            //foreach (var item in result)
+            //{
+            //    Console.WriteLine(item);
+            //}
+            #endregion
+
+            #region Question 6
+            //6.Create a new anonymous type with three properties:
+            //● Name → the product name
+            //● Price → the unit price
+            //● StockStatus → a string: "Available" if UnitsInStock > 0, otherwise "Out of Stock"
+            //● Print the result
+            //var result = Source.ProductList.Select(p => new 
+            //{p.ProductName ,
+            //    p.UnitPrice ,
+            //    StockStatus = p.UnitsInStock > 0  ? "Available" : "Out of Stock"
+            //});
             //foreach (var item in result)
             //{
             //    Console.WriteLine(item);
