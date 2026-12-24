@@ -79,7 +79,15 @@ namespace LINQ01
             //}
             #endregion
 
+            #region Question 7
+            //7. Print each product's name along with its position (1-based) in the list. Expected format: 1. Chai, 2. Chang, etc.
+            //var result = Source.ProductList.Select((p, i) => new { Position = i + 1, p.ProductName });
+            //foreach (var item in result)
+            //{
+            //    Console.WriteLine(item);
+            //}
 
+            #endregion
 
         }
     }
