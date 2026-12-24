@@ -90,11 +90,11 @@ namespace LINQ01
             #endregion
 
             #region Question 8
-            var result = Source.ProductList.OrderBy(p => p.Category).ThenByDescending(p => p.UnitPrice);
-            foreach (var item in result)
-            {
-                Console.WriteLine(item);
-            }
+            //var result = Source.ProductList.OrderBy(p => p.Category).ThenByDescending(p => p.UnitPrice);
+            //foreach (var item in result)
+            //{
+            //    Console.WriteLine(item);
+            //}
             #endregion
 
         }
