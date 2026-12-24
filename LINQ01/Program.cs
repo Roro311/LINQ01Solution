@@ -135,6 +135,16 @@ namespace LINQ01
             //}
             #endregion
 
+            #region Question 13
+            //13. Create a list of all digits in the array whose second letter is 'i' that is reversed from the order in the original array. 
+            //var Arr = new string[] { "zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine" };
+            //var result = Arr.Where(s =>  s[1] == 'i').Reverse();
+            //foreach (var item in result)
+            //{
+            //    Console.WriteLine(item);
+            //}
+            #endregion
+
         }
     }
 }
